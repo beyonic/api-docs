@@ -1,7 +1,6 @@
 ## End of Life notice
 
-This Repository is nolonger supported. It was made private on **Thursday Nov 26, 2026.**
-Any users should contact [Onafriq](https://onafriq.com) for the supported ways of connecting to Onafriq's APIs.
+This Repository is no longer supported. Any users should contact [Onafriq](https://onafriq.com) for the supported ways of connecting to Onafriq's APIs.
 
 <hr/>
 
