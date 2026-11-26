@@ -3,8 +3,6 @@
 This Repository is nolonger supported. It was made private on **Thursday Nov 26, 2026.**
 Any users should contact [Onafriq](https://onafriq.com) for the supported ways of connecting to Onafriq's APIs.
 
-## ---
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/lord/img/master/logo-slate.png" alt="Slate: API Documentation Generator" width="226">
   <br>
